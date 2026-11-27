@@ -1,0 +1,1 @@
+{"uuid": "3d7294c0-135d-447a-ac61-312ec8a188c5", "children": ["d0fcfdab-2b28-4e2f-9efe-df6a86a184aa"], "befores": [{"name": "aiohttp_client_cls", "status": "passed", "start": 1795764818812, "stop": 1795764818812}], "afters": [{"name": "aiohttp_client_cls::<lambda>", "start": 1795764818819}], "start": 1795764818812, "stop": 1795764818819}
